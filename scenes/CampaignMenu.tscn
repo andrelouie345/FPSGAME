@@ -1,0 +1,67 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/CampaignMenu.gd" id="1"]
+
+[node name="CampaignMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.025, 0.044, 0.052, 1)
+
+[node name="SafeArea" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CampaignCard" type="PanelContainer" parent="SafeArea"]
+custom_minimum_size = Vector2(920, 660)
+layout_mode = 2
+
+[node name="CampaignLayout" type="VBoxContainer" parent="SafeArea/CampaignCard"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="SafeArea/CampaignCard/CampaignLayout"]
+layout_mode = 2
+text = "CAMPAIGN"
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.9, 0.95, 0.94, 1)
+theme_override_font_sizes/font_size = 42
+
+[node name="Subtitle" type="Label" parent="SafeArea/CampaignCard/CampaignLayout"]
+layout_mode = 2
+text = "FIVE-MISSION OPERATIONS  //  PROGRESS SAVED LOCALLY"
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.34, 0.69, 0.69, 1)
+theme_override_font_sizes/font_size = 16
+
+[node name="LevelScroll" type="ScrollContainer" parent="SafeArea/CampaignCard/CampaignLayout"]
+custom_minimum_size = Vector2(0, 440)
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="LevelList" type="VBoxContainer" parent="SafeArea/CampaignCard/CampaignLayout/LevelScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="BackButton" type="Button" parent="SafeArea/CampaignCard/CampaignLayout"]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+text = "BACK TO MAIN MENU"

@@ -1,0 +1,91 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/multiplayer/OnlineLobby.gd" id="1"]
+
+[node name="OnlineLobby" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.06, 0.09, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "ONLINE 1v1"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 32
+
+[node name="SubtitleLabel" type="Label" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "Same PC: join 127.0.0.1. On a LAN, join using the host PC's IPv4 address. UDP port 27016 by default."
+autowrap_mode = 3
+
+[node name="PlayerNameEdit" type="LineEdit" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+placeholder_text = "Player name"
+text = "Player"
+
+[node name="AddressEdit" type="LineEdit" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+placeholder_text = "Server address"
+text = "127.0.0.1"
+
+[node name="PortEdit" type="LineEdit" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+placeholder_text = "Port"
+text = "27016"
+
+[node name="PlayerList" type="Label" parent="CenterContainer/Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+text = "PLAYERS"
+autowrap_mode = 3
+
+[node name="HostButton" type="Button" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "HOST MATCH"
+
+[node name="JoinButton" type="Button" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "JOIN MATCH"
+
+[node name="StartButton" type="Button" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+disabled = true
+text = "START MATCH"
+
+[node name="BackButton" type="Button" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "BACK TO MENU"
+
+[node name="StatusLabel" type="Label" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+autowrap_mode = 3
+text = "Ready to host or join."

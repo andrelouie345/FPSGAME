@@ -1,0 +1,159 @@
+9cad1ddce9e5a63143ba340c9520626b
+::res://::1795568058
+export_presets.cfg::TextFile::-1::1795568058::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::395816758414641002::1794886710::1794886816::1::::<><><>0<>0<>e4dd4eef0f3ba8a889130b8bf5735f41<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1795566913::0::1::::<><><>0<>0<><>::
+::res://assets/::1794887358
+::res://assets/audio/::1794887358
+::res://assets/characters/::1794887358
+::res://assets/characters/first_person_arms/::1795431480
+ak47_hands.glb::PackedScene::7170151440884391264::1794238592::1795415192::1::::<><><>0<>0<>c4239f5d3b5a0d66e36ec1f4ec36aab0<>res://.godot/imported/ak47_hands.glb-8aa13af16c3d2301214062cdd6a334eb.scn::uid://c6q5vf21b5rj7::::res://assets/characters/first_person_arms/ak47_hands_Blued steel_texture.png<>uid://1djyvov2nn0m::::res://assets/characters/first_person_arms/ak47_hands_Blackened steel_texture.png<>uid://jvwit6dgs7cw::::res://assets/characters/first_person_arms/ak47_hands_Oiled walnut_texture.png<>uid://cfh1ek7nn1i30::::res://assets/characters/first_person_arms/ak47_hands_Worn walnut_texture.png<>uid://b7pjua45hmrsw::::res://assets/characters/first_person_arms/ak47_hands_Rubber_texture.png<>uid://dbboelk28xd27::::res://assets/characters/first_person_arms/ak47_hands_Olive uniform_texture.png<>uid://bgo4jfrrxamne::::res://assets/characters/first_person_arms/ak47_hands_Glove reinforcement_texture.png<>uid://b3xll2wtwwkrm::::res://assets/characters/first_person_arms/ak47_hands_Tactical glove_texture.png
+ak47_hands_Blackened steel_texture.png::CompressedTexture2D::1831693505448003658::1794238319::1795415192::1::::<><><>0<>0<>c3b5e984e2d7ad6aeebcd7eefe21b07d<>res://.godot/imported/ak47_hands_Blackened steel_texture.png-e4de78ecc11af48aee3a63577871c1bf.ctex::
+ak47_hands_Blued steel_texture.png::CompressedTexture2D::6983584881195485590::1794238319::1795415192::1::::<><><>0<>0<>6fa4951c5d04894243e2d68d4c288a1c<>res://.godot/imported/ak47_hands_Blued steel_texture.png-97d6158d2fb575fed581591a61d86416.ctex::
+ak47_hands_Glove reinforcement_texture.png::CompressedTexture2D::2838232188695081790::1794238319::1795415192::1::::<><><>0<>0<>b1f51070bcf835bddd2ab8f1e60340db<>res://.godot/imported/ak47_hands_Glove reinforcement_texture.png-0269a7cdb9299d86a7b2d30b9c491138.ctex::
+ak47_hands_Oiled walnut_texture.png::CompressedTexture2D::676402631747306602::1794238319::1795415192::1::::<><><>0<>0<>db0c02d7add783891d68630cc064a4a2<>res://.godot/imported/ak47_hands_Oiled walnut_texture.png-e0451e532945b4531c76bddc557184ef.ctex::
+ak47_hands_Olive uniform_texture.png::CompressedTexture2D::7232373048022405098::1794238319::1795415192::1::::<><><>0<>0<>ae8ba8e5820cffafa62f65b5ea0d258c<>res://.godot/imported/ak47_hands_Olive uniform_texture.png-c77a085a88b6ccbd22d1f556b27f0101.ctex::
+ak47_hands_Rubber_texture.png::CompressedTexture2D::4664011561406267150::1794238319::1795415192::1::::<><><>0<>0<>b373b0d5f5ebcd008b8ea60e6bbb2196<>res://.godot/imported/ak47_hands_Rubber_texture.png-6abc0b65f15a92875ab36c27e8bafa6c.ctex::
+ak47_hands_Tactical glove_texture.png::CompressedTexture2D::4399877977564467942::1794238319::1795415192::1::::<><><>0<>0<>ddcdfdc27f17ce75d30f7eba4e4ed740<>res://.godot/imported/ak47_hands_Tactical glove_texture.png-6dc92b2b22c5d01af81941cc890b049f.ctex::
+ak47_hands_Worn walnut_texture.png::CompressedTexture2D::5139822590118637873::1794238319::1795415192::1::::<><><>0<>0<>95ab23208328130b593f5b89763379b9<>res://.godot/imported/ak47_hands_Worn walnut_texture.png-8ccd107f710d572c6047e29c574d098d.ctex::
+tactical_arms.glb::PackedScene::8045180184209203113::1795431244::1795431480::1::::<><><>0<>0<>6e198d7d435f09df1e34756d6a4ced67<>res://.godot/imported/tactical_arms.glb-869dcd59b0a5187d4d6c328bee0be19f.scn::uid://b581l8pxc7a3t::::res://assets/characters/first_person_arms/tactical_arms_0.png<>uid://u6q6bu0b6u21::::res://assets/characters/first_person_arms/tactical_arms_1.png<>uid://bsaypb5ypfhbd::::res://assets/characters/first_person_arms/tactical_arms_2.png
+tactical_arms_0.png::CompressedTexture2D::4561810501754494219::1795430665::1795430665::1::::<><><>0<>0<>5a61980363286d8a05050668a6a248d7<>res://.godot/imported/tactical_arms_0.png-8e5a4fc8ed3d16390c5c1ca32f4114f8.ctex::
+tactical_arms_1.png::CompressedTexture2D::1468799499189718824::1795430665::1795430665::1::::<><><>0<>0<>3b4a16fd2c0289cfb99874b9b0f7fa37<>res://.godot/imported/tactical_arms_1.png-f58f5c5785d21743fb847c00a16c8279.ctex::
+tactical_arms_2.png::CompressedTexture2D::3651303963890835033::1795430665::1795430665::1::::<><><>0<>0<>d0f5e3b6c0955d691249c40cfa05d723<>res://.godot/imported/tactical_arms_2.png-d72f4ca56bddc08b775a594f7f57ab34.ctex::
+tactical_arms_KnuckleArmorTPR_tex.png::CompressedTexture2D::2589209265260598576::1795415909::1795415909::1::::<><><>0<>0<>ba0eaf5e359b7e8599166b5f8cf87360<>res://.godot/imported/tactical_arms_KnuckleArmorTPR_tex.png-b521fb5fb4fa5586ba9759b85f0d4845.ctex::
+tactical_arms_TacticalCamoUniform_tex.png::CompressedTexture2D::6473239821342434198::1795415909::1795415909::1::::<><><>0<>0<>cd5a1c622d5bf6f34780a63e6bb881ac<>res://.godot/imported/tactical_arms_TacticalCamoUniform_tex.png-760b948b5ed36307364202a8dd4f751a.ctex::
+tactical_arms_TacticalShootingGlove_tex.png::CompressedTexture2D::3044308233208609393::1795415909::1795415909::1::::<><><>0<>0<>e2b120b17ceb9525d9ca9b7ffe375ea6<>res://.godot/imported/tactical_arms_TacticalShootingGlove_tex.png-2794c25db126b237693919115463ccbf.ctex::
+::res://assets/characters/third_person/::1794887358
+::res://assets/environments/::1794887358
+::res://assets/environments/arena/::1794887358
+::res://assets/environments/props/::1795414619
+shooting_target_set.fbx::PackedScene::5597666834038114755::1794412530::1795414619::1::::<><><>0<>0<>e46a9f3577a64d710e1fd9732029532b<>res://.godot/imported/shooting_target_set.fbx-23b6d302142db805c3a67297d36f9200.scn::
+target_bullseye.glb::PackedScene::2343454268123799537::1794238592::1795414618::1::::<><><>0<>0<>9664d7b34030865d31287d2497e4e08e<>res://.godot/imported/target_bullseye.glb-148e53cf9fe8bcecd48468e53401753b.scn::uid://dx5wvbcs7jr8b::::res://assets/environments/props/target_bullseye_Target paper_texture.png<>uid://bttc3n1oyb08l::::res://assets/environments/props/target_bullseye_Silhouette_texture.png<>uid://c7bcml1er5epd::::res://assets/environments/props/target_bullseye_Target white_texture.png<>uid://gs6fwcrwddw4::::res://assets/environments/props/target_bullseye_Target red_texture.png<>uid://bp1ktwtm7fv0q::::res://assets/environments/props/target_bullseye_Target stand_texture.png
+target_bullseye_Silhouette_texture.png::CompressedTexture2D::3759404049994426137::1794238597::1795414616::1::::<><><>0<>0<>09c65c64ca325aa4a47a77d643a9ad28<>res://.godot/imported/target_bullseye_Silhouette_texture.png-c5c09c63e1281ffaf356c4075213e632.ctex::
+target_bullseye_Target paper_texture.png::CompressedTexture2D::8836910119362640175::1794238597::1795414616::1::::<><><>0<>0<>2c22e541a7450dc8b9455a8f2c3161e8<>res://.godot/imported/target_bullseye_Target paper_texture.png-adb204d2ffd1e9007eb6f4031069e8e9.ctex::
+target_bullseye_Target red_texture.png::CompressedTexture2D::460184176551790893::1794238597::1795414616::1::::<><><>0<>0<>03e8adc36c58fc8957803f78c9a06909<>res://.godot/imported/target_bullseye_Target red_texture.png-94c0580167983ced0c3a0e77216d7da9.ctex::
+target_bullseye_Target stand_texture.png::CompressedTexture2D::3493569445334195230::1794238597::1795414616::1::::<><><>0<>0<>aac44dc2d189b9192a6af33f8b9163fc<>res://.godot/imported/target_bullseye_Target stand_texture.png-a5806fcb9326233b3e61588b1d0a12a4.ctex::
+target_bullseye_Target white_texture.png::CompressedTexture2D::7021092223197099921::1794238597::1795414616::1::::<><><>0<>0<>fcccfbd24b1a84f696628d4dc8cf702c<>res://.godot/imported/target_bullseye_Target white_texture.png-1fd125c92e9c76c6c432262e66f52d34.ctex::
+target_silhouette.glb::PackedScene::5125623667754579369::1794238592::1795414617::1::::<><><>0<>0<>6194e78175686861a8651f9971a4d45c<>res://.godot/imported/target_silhouette.glb-7aaa70f885f280fedcdbc21395564e5a.scn::uid://8peaa2q5iaex::::res://assets/environments/props/target_silhouette_Target paper_texture.png<>uid://c8xbqqil1n6pl::::res://assets/environments/props/target_silhouette_Silhouette_texture.png<>uid://dor36xwiqa2jb::::res://assets/environments/props/target_silhouette_Target red_texture.png<>uid://dq2un56dbld6r::::res://assets/environments/props/target_silhouette_Target stand_texture.png
+target_silhouette_Silhouette_texture.png::CompressedTexture2D::7136644038747009773::1794238597::1795414616::1::::<><><>0<>0<>b767b5ed44cc33d69a48d8a9701fc3d3<>res://.godot/imported/target_silhouette_Silhouette_texture.png-f02162774aeea3bfc8dbfea89ab4550e.ctex::
+target_silhouette_Target paper_texture.png::CompressedTexture2D::2347440416814121855::1794238597::1795414616::1::::<><><>0<>0<>2f17331e10767519e0592c70a3d94c08<>res://.godot/imported/target_silhouette_Target paper_texture.png-071ab072fd781e96f593ab946c4e1bbc.ctex::
+target_silhouette_Target red_texture.png::CompressedTexture2D::8178756961646932255::1794238597::1795414617::1::::<><><>0<>0<>470faa677e7ca9740462d40c92ad1d07<>res://.godot/imported/target_silhouette_Target red_texture.png-ed58c1d887d921bcb0cb69c1fba04432.ctex::
+target_silhouette_Target stand_texture.png::CompressedTexture2D::8339260927551048899::1794238597::1795414617::1::::<><><>0<>0<>f4d758e35e68905d99775cbf494956d2<>res://.godot/imported/target_silhouette_Target stand_texture.png-decca405d810e978ccaca42dba7c96f3.ctex::
+::res://assets/environments/training/::1795414617
+shooting_range_environment_compat.glb::PackedScene::3989439059786436816::1794415540::1795414617::1::::<><><>0<>0<>93e9312b6dce5f3de5e4670371528256<>res://.godot/imported/shooting_range_environment_compat.glb-971c8914c05a17f8a05d1aeb89a8d9c7.scn::uid://b4ibxmx10vlsv::::res://assets/environments/training/shooting_range_environment_compat_wood.png<>uid://m40gax4l6ju8::::res://assets/environments/training/shooting_range_environment_compat_painted.png<>uid://cdneqsx01r60s::::res://assets/environments/training/shooting_range_environment_compat_concrete.png
+shooting_range_environment_compat_concrete.png::CompressedTexture2D::5010517231898759912::1794415659::1795414617::1::::<><><>0<>0<>3846e203ef2645fe72970e52df6a7611<>res://.godot/imported/shooting_range_environment_compat_concrete.png-449a7cd249903069513bdf2be5c0840a.ctex::
+shooting_range_environment_compat_painted.png::CompressedTexture2D::903661754970771189::1794415659::1795414617::1::::<><><>0<>0<>cbab9e8223c67204f4cfc85827b51b4a<>res://.godot/imported/shooting_range_environment_compat_painted.png-ce34077313e00bee18fa99d33683c54c.ctex::
+shooting_range_environment_compat_wood.png::CompressedTexture2D::4438514628507368925::1794415659::1795414617::1::::<><><>0<>0<>49eb5f3ce221ed7013385b0363f2ef06<>res://.godot/imported/shooting_range_environment_compat_wood.png-068f4e86e884d75aab6fc3daad40258d.ctex::
+::res://assets/materials/::1794887358
+::res://assets/textures/::1794887358
+::res://assets/vfx/::1794887358
+::res://assets/weapons/::1794887358
+::res://assets/weapons/ak47/::1795538641
+ak47_realistic.glb::PackedScene::5580568334511318278::1794415902::1795414618::1::::<><><>0<>0<>0c21bc0c52f1967c4f0110b9d10fdc84<>res://.godot/imported/ak47_realistic.glb-7b917e8dc5eec1b9a8976f82e4409a95.scn::uid://djioexjh3duv2::::res://assets/weapons/ak47/ak47_realistic_AK473_Material_1.png<>uid://cafuet1ec0ig::::res://assets/weapons/ak47/ak47_realistic_AK473_Material.002_Metalness-AK473_Material.png<>uid://bdf8ubaosag6s::::res://assets/weapons/ak47/ak47_realistic_AK473_Material.png<>uid://qxys2sn5850i::::res://assets/weapons/ak47/ak47_realistic_AK473_Material_4.png<>uid://cf40rvxc4nsk1::::res://assets/weapons/ak47/ak47_realistic_AK473_Material.001_Metalness-AK473_Material.png<>uid://cuclpqth4ycym::::res://assets/weapons/ak47/ak47_realistic_AK473_Material_3.png<>uid://jptf4ctxpwk2::::res://assets/weapons/ak47/ak47_realistic_AK473_Material_7.png<>uid://cdpla4682yop6::::res://assets/weapons/ak47/ak47_realistic_AK473_Material.006_Metalness-AK473_Material.png<>uid://73i6vws0mgst::::res://assets/weapons/ak47/ak47_realistic_AK473_Material_6.png<>uid://b6mv0jhmqqqf7::::res://assets/weapons/ak47/ak47_realistic_AK474_Material_10.png<>uid://ce43ttkc2gs7i::::res://assets/weapons/ak47/ak47_realistic_AK474_Material.007_Metalness-AK474_Material.png<>uid://bjcp7mbdajfa6::::res://assets/weapons/ak47/ak47_realistic_AK474_Material.png<>uid://cjdm5ras7cur8::::res://assets/weapons/ak47/ak47_realistic_AK74 MAGAZINE_Material_13.png<>uid://bx4b1jfnju55s::::res://assets/weapons/ak47/ak47_realistic_AK74 MAGAZINE_Material.010_Metalness-AK74 MAGAZINE_Material.png<>uid://c1j1qkw1lbtw8::::res://assets/weapons/ak47/ak47_realistic_AK74 MAGAZINE_Material.png<>uid://ce3rboi65tbx2::::res://assets/weapons/ak47/ak47_realistic_AK74 MAGAZINE_Material_16.png<>uid://cdhwu3rfmgnvm::::res://assets/weapons/ak47/ak47_realistic_AK74 MAGAZINE_Material.009_Metalness-AK74 MAGAZINE_Material.png<>uid://bf24owod7vp31::::res://assets/weapons/ak47/ak47_realistic_AK74 MAGAZINE_Material_15.png
+ak47_realistic_AK74 MAGAZINE_Material.009_Metalness-AK74 MAGAZINE_Material.png::CompressedTexture2D::4999231529456621658::1794416077::1795538641::1::::<><><>0<>0<>370dcd016e089072136cc349b6efc71c<>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material.009_Metalness-AK74 MAGAZINE_Material.png-5f7f209124f6e479315b074248dab65a.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material.009_Metalness-AK74 MAGAZINE_Material.png-5f7f209124f6e479315b074248dab65a.etc2.ctex::
+ak47_realistic_AK74 MAGAZINE_Material.010_Metalness-AK74 MAGAZINE_Material.png::CompressedTexture2D::4060738670907555862::1794416076::1795538641::1::::<><><>0<>0<>35b784c96bec8315e09c7bb4c58842a2<>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material.010_Metalness-AK74 MAGAZINE_Material.png-cd635cc44c2a7f0643137b345466d1ae.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material.010_Metalness-AK74 MAGAZINE_Material.png-cd635cc44c2a7f0643137b345466d1ae.etc2.ctex::
+ak47_realistic_AK74 MAGAZINE_Material.png::CompressedTexture2D::6617938476691269841::1794416076::1795538641::1::::<><><>0<>0<>bbe645eaa98a8d513a99c88edcf87c3b<>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material.png-64633ac7881774b92dccd222987c86c8.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material.png-64633ac7881774b92dccd222987c86c8.etc2.ctex::
+ak47_realistic_AK74 MAGAZINE_Material_13.png::CompressedTexture2D::5411517164878672515::1794416076::1795538641::1::::<><><>0<>0<>dbe23386cb3bf2a2f4da147af66fd901<>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material_13.png-ab1c7f256eea6af892f200c74f57e92f.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material_13.png-ab1c7f256eea6af892f200c74f57e92f.etc2.ctex::
+ak47_realistic_AK74 MAGAZINE_Material_15.png::CompressedTexture2D::2794890072468650646::1794416076::1795538641::1::::<><><>0<>0<>25231fe8e92ae1e1a0f85591b004af09<>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material_15.png-1e196e6b28a75e78c2adb77de37c471c.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material_15.png-1e196e6b28a75e78c2adb77de37c471c.etc2.ctex::
+ak47_realistic_AK74 MAGAZINE_Material_16.png::CompressedTexture2D::5112434042857614469::1794416077::1795538641::1::::<><><>0<>0<>b7f44823c8fc5bc99d5bf44b3d321da0<>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material_16.png-7b014a196e92a7c6de68e911f859f3bd.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK74 MAGAZINE_Material_16.png-7b014a196e92a7c6de68e911f859f3bd.etc2.ctex::
+ak47_realistic_AK473_Material.001_Metalness-AK473_Material.png::CompressedTexture2D::5185201962410653678::1794416074::1795538641::1::::<><><>0<>0<>688cffdfab53fdbbdcfe6a04128d0e98<>res://.godot/imported/ak47_realistic_AK473_Material.001_Metalness-AK473_Material.png-f3d40e69d53d7b0d07866eef60104698.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material.001_Metalness-AK473_Material.png-f3d40e69d53d7b0d07866eef60104698.etc2.ctex::
+ak47_realistic_AK473_Material.002_Metalness-AK473_Material.png::CompressedTexture2D::140717228749453642::1794416073::1795538641::1::::<><><>0<>0<>80dea4496c563e54f277d9f5d4331412<>res://.godot/imported/ak47_realistic_AK473_Material.002_Metalness-AK473_Material.png-d1f653c0c7aeecd975a56257eef99be5.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material.002_Metalness-AK473_Material.png-d1f653c0c7aeecd975a56257eef99be5.etc2.ctex::
+ak47_realistic_AK473_Material.006_Metalness-AK473_Material.png::CompressedTexture2D::5015043024134128165::1794416075::1795538641::1::::<><><>0<>0<>58e7ab415782111d471c8ed25a2bf075<>res://.godot/imported/ak47_realistic_AK473_Material.006_Metalness-AK473_Material.png-d4788bcc1a22f9cda02358545e853351.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material.006_Metalness-AK473_Material.png-d4788bcc1a22f9cda02358545e853351.etc2.ctex::
+ak47_realistic_AK473_Material.png::CompressedTexture2D::2609348533200396456::1794416072::1795538641::1::::<><><>0<>0<>8d7acaa2d9866f5b6335d2c2c4e37cb7<>res://.godot/imported/ak47_realistic_AK473_Material.png-ee713c2362b5e2b93d74b08ac928a264.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material.png-ee713c2362b5e2b93d74b08ac928a264.etc2.ctex::
+ak47_realistic_AK473_Material_1.png::CompressedTexture2D::7808335069224323117::1794416073::1795538641::1::::<><><>0<>0<>0082fa678cf2e8e25e51b0dac53d0980<>res://.godot/imported/ak47_realistic_AK473_Material_1.png-7948e152589b157e2eb6e15bdb1ef7a4.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material_1.png-7948e152589b157e2eb6e15bdb1ef7a4.etc2.ctex::
+ak47_realistic_AK473_Material_3.png::CompressedTexture2D::6181442539566608244::1794416073::1795538641::1::::<><><>0<>0<>ec1888aee49f944cbbb7bb3a39515ac9<>res://.godot/imported/ak47_realistic_AK473_Material_3.png-4cfdc5a95a8f34f2b90da3fce21e1ffb.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material_3.png-4cfdc5a95a8f34f2b90da3fce21e1ffb.etc2.ctex::
+ak47_realistic_AK473_Material_4.png::CompressedTexture2D::1171992985237592794::1794416074::1795538641::1::::<><><>0<>0<>734e44441be32f69d731401f4ad143d5<>res://.godot/imported/ak47_realistic_AK473_Material_4.png-b9d9ca0a12723b7533facea7bf9268d9.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material_4.png-b9d9ca0a12723b7533facea7bf9268d9.etc2.ctex::
+ak47_realistic_AK473_Material_6.png::CompressedTexture2D::2304387806911668927::1794416074::1795538641::1::::<><><>0<>0<>ea427f58bd415fc6af950377843f03be<>res://.godot/imported/ak47_realistic_AK473_Material_6.png-fbca2a07197c69ab2f25d2ac679ce227.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material_6.png-fbca2a07197c69ab2f25d2ac679ce227.etc2.ctex::
+ak47_realistic_AK473_Material_7.png::CompressedTexture2D::663829338046662543::1794416074::1795538641::1::::<><><>0<>0<>e167e1830f6206c1a8349e1ce76d690a<>res://.godot/imported/ak47_realistic_AK473_Material_7.png-d4d7ee8b04087c9fc2b6861e16e1890f.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK473_Material_7.png-d4d7ee8b04087c9fc2b6861e16e1890f.etc2.ctex::
+ak47_realistic_AK474_Material.007_Metalness-AK474_Material.png::CompressedTexture2D::5115198716206625712::1794416075::1795538641::1::::<><><>0<>0<>2e1efbbc6333e745cbad95cfd766fa64<>res://.godot/imported/ak47_realistic_AK474_Material.007_Metalness-AK474_Material.png-55f49cc6eb4cf2b2cd73ff1bf3584f19.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK474_Material.007_Metalness-AK474_Material.png-55f49cc6eb4cf2b2cd73ff1bf3584f19.etc2.ctex::
+ak47_realistic_AK474_Material.png::CompressedTexture2D::3023217564201637659::1794416075::1795538641::1::::<><><>0<>0<>9093e99f9dda29c3d9d755aaead33af7<>res://.godot/imported/ak47_realistic_AK474_Material.png-2ddd70d4a813959ed726cba6c2739cc0.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK474_Material.png-2ddd70d4a813959ed726cba6c2739cc0.etc2.ctex::
+ak47_realistic_AK474_Material_10.png::CompressedTexture2D::4588367555307576650::1794416075::1795538641::1::::<><><>0<>0<>75167b703e0258d30934972b7e758035<>res://.godot/imported/ak47_realistic_AK474_Material_10.png-8ef3e7835db7151cf16a03657702fd47.s3tc.ctex<*>res://.godot/imported/ak47_realistic_AK474_Material_10.png-8ef3e7835db7151cf16a03657702fd47.etc2.ctex::
+::res://assets/weapons/m4a1/::1795416024
+m4a1_magazine.glb::PackedScene::6625680798084275734::1795415989::1795416024::1::::<><><>0<>0<>998a9cbd1bb8ac5f8023f2cb2aa9e751<>res://.godot/imported/m4a1_magazine.glb-6b6e2d0a48922437879b416d4ce4e479.scn::
+m4a1_realistic.glb::PackedScene::2347198558012160571::1795415989::1795416024::1::::<><><>0<>0<>4ba60027068bdc2bd7f33346f298ff68<>res://.godot/imported/m4a1_realistic.glb-01f3a30310b92c21d59e88b319772fbb.scn::uid://dasfw0jjdyepx::::res://assets/weapons/m4a1/m4a1_realistic_AnodizedAluminum_tex.png<>uid://yakbbqlyuk62::::res://assets/weapons/m4a1/m4a1_realistic_ParkerizedSteel_tex.png<>uid://vvk8b6nsypuf::::res://assets/weapons/m4a1/m4a1_realistic_TacticalPolymer_tex.png<>uid://cy817v1q6tg4u::::res://assets/weapons/m4a1/m4a1_realistic_OpticHousing_tex.png<>uid://bd4135th27oo::::res://assets/weapons/m4a1/m4a1_realistic_OpticGlass_tex.png
+m4a1_realistic_AnodizedAluminum_tex.png::CompressedTexture2D::7196765050482988789::1795415909::1795416024::1::::<><><>0<>0<>bd202f2f654a4dd2a8725b015b104a3c<>res://.godot/imported/m4a1_realistic_AnodizedAluminum_tex.png-f959d33b9033769d6b9da4c61348d5e4.ctex::
+m4a1_realistic_OpticGlass_tex.png::CompressedTexture2D::78190718203629074::1795415909::1795416024::1::::<><><>0<>0<>047efd4a53a0a51f9e79fd366678e4ab<>res://.godot/imported/m4a1_realistic_OpticGlass_tex.png-d6eaa72409b617a0946058898654f021.ctex::
+m4a1_realistic_OpticHousing_tex.png::CompressedTexture2D::6527135011724252430::1795415909::1795416024::1::::<><><>0<>0<>fd74e744aa81ee686e7965357321c739<>res://.godot/imported/m4a1_realistic_OpticHousing_tex.png-a1d45d6e67e9084cc919aa7c6fc1a21b.ctex::
+m4a1_realistic_ParkerizedSteel_tex.png::CompressedTexture2D::1685141280807228001::1795415909::1795416024::1::::<><><>0<>0<>a7b7414e9eaf93872ab4fad06c208e25<>res://.godot/imported/m4a1_realistic_ParkerizedSteel_tex.png-5102969789d7cbb1610749139386a380.ctex::
+m4a1_realistic_TacticalPolymer_tex.png::CompressedTexture2D::1517983851388424489::1795415909::1795416024::1::::<><><>0<>0<>0a28a607c0eafacc3c3a2fd0dec58cdd<>res://.godot/imported/m4a1_realistic_TacticalPolymer_tex.png-c66303061fe79fd48d5096ac886c7d53.ctex::
+::res://build/::1795484091
+::res://build/android/::1795568058
+::res://data/::1794887358
+::res://data/levels/::1794887358
+::res://data/weapons/::1794888453
+AK47.tres::Resource/WeaponData::-1::1794888453::0::1::::<><><>0<>0<><>::res://scripts/weapons/WeaponData.gd
+M4A1.tres::Resource/WeaponData::-1::1794888453::0::1::::<><><>0<>0<><>::res://scripts/weapons/WeaponData.gd
+::res://debug_captures/::1795474560
+ak47_first_person_ads.png::CompressedTexture2D::423660933359752182::1795431788::1795474560::1::::<><><>0<>0<>644ae9692559421b3cbd38151d742201<>res://.godot/imported/ak47_first_person_ads.png-cb16787c2d31c21f6c3e8c5f381262a7.ctex::
+ak47_first_person_idle.png::CompressedTexture2D::7823995745407672268::1795431787::1795474560::1::::<><><>0<>0<>6da4f72f41d73783a0f1679b65f151b2<>res://.godot/imported/ak47_first_person_idle.png-59a5e12c0aeb5e91fceb48fa8d87bd54.ctex::
+ak47_first_person_reload.png::CompressedTexture2D::1739963905085158079::1795431788::1795474560::1::::<><><>0<>0<>46b6df41903e8e18bbc892f695d372e3<>res://.godot/imported/ak47_first_person_reload.png-a33b8aa77914a58c0eb14b91c217daf8.ctex::
+ak47_test_pos.png::CompressedTexture2D::8558694027177593111::1795431151::1795431479::1::::<><><>0<>0<>e14c2bf990b347e50800568b70f9942b<>res://.godot/imported/ak47_test_pos.png-c547f7c703572dd1fb8f9f1a47102f91.ctex::
+m4a1_first_person_ads.png::CompressedTexture2D::6741320661874189697::1795431790::1795474560::1::::<><><>0<>0<>1fb217fb755b15b9b2b0624db2f6d546<>res://.godot/imported/m4a1_first_person_ads.png-bf870d9fe418b8a54f22ec254649dc79.ctex::
+m4a1_first_person_idle.png::CompressedTexture2D::7288613220331524229::1795431789::1795474560::1::::<><><>0<>0<>29112d061c5d8d4ee4fd991b8bf93b81<>res://.godot/imported/m4a1_first_person_idle.png-637004e2bc421d9b1426de419d216b01.ctex::
+m4a1_first_person_reload.png::CompressedTexture2D::4658043688746908380::1795431789::1795474560::1::::<><><>0<>0<>c498cc141e2e18f5bc3ca4fdcd3ebaae<>res://.godot/imported/m4a1_first_person_reload.png-34816fe57e64f24ad4c96f75c301c472.ctex::
+m4a1_test_pos.png::CompressedTexture2D::2276676581043775410::1795431151::1795431479::1::::<><><>0<>0<>5eadd3019435fc69989c318eb062c7e3<>res://.godot/imported/m4a1_test_pos.png-12b0b3e63a11ec11f6946001f6929dde.ctex::
+::res://docs/::1795408794
+ASSET_LICENSES.md::TextFile::-1::1795409397::0::1::::<><><>0<>0<><>::
+TESTING.md::TextFile::-1::1795425865::0::1::::<><><>0<>0<><>::
+::res://scenes/::1794890202
+ArenaMode.tscn::PackedScene::-1::1795540952::0::1::::<><><>0<>0<><>::res://scripts/arena/MatchManager.gd
+CampaignMenu.tscn::PackedScene::-1::1794890198::0::1::::<><><>0<>0<><>::res://scripts/ui/CampaignMenu.gd
+MainMenu.tscn::PackedScene::-1::1795539833::0::1::::<><><>0<>0<><>::res://scripts/ui/MainMenu.gd
+TrainingArena.tscn::PackedScene::-1::1794890764::0::1::::<><><>0<>0<><>::res://scripts/training/TrainingManager.gd<>res://scenes/player/Player.tscn<>res://scenes/ui/Phase1HUD.tscn
+::res://scenes/arena/::1794887358
+::res://scenes/main/::1794887532
+TestRange.tscn::PackedScene::-1::1794887532::0::1::::<><><>0<>0<><>::res://scripts/main/TestRange.gd<>res://scenes/player/Player.tscn<>res://scenes/ui/Phase1HUD.tscn
+::res://scenes/multiplayer/::1794925863
+OnlineLobby.tscn::PackedScene::-1::1795565511::0::1::::<><><>0<>0<><>::res://scripts/multiplayer/OnlineLobby.gd
+::res://scenes/player/::1794887532
+Player.tscn::PackedScene::-1::1794888631::0::1::::<><><>0<>0<><>::res://scripts/player/PlayerController.gd<>res://scripts/weapons/WeaponManager.gd<>res://data/weapons/AK47.tres<>res://data/weapons/M4A1.tres
+::res://scenes/targets/::1794887532
+TrainingTarget.tscn::PackedScene::-1::1794889545::0::1::::<><><>0<>0<><>::res://scripts/targets/TrainingTarget.gd
+::res://scenes/training/::1794887358
+::res://scenes/ui/::1795539825
+Phase1HUD.tscn::PackedScene::-1::1795539307::0::1::::<><><>0<>0<><>::res://scripts/ui/Phase1HUD.gd<>res://scripts/player/VirtualJoystick.gd
+TouchControlEditor.tscn::PackedScene::-1::1795540586::0::1::::<><><>0<>0<><>::res://scripts/ui/TouchControlEditor.gd
+::res://scripts/::1794887358
+::res://scripts/arena/::1794886815
+MatchManager.gd::GDScript::6919107126213762642::1795566761::0::1::::<>Node3D<><>0<>0<><>::
+::res://scripts/autoload/::1794889987
+GameProgress.gd::GDScript::1001818123914881088::1794889987::0::1::::<>Node<><>0<>0<><>::
+SettingsManager.gd::GDScript::6049575011291211229::1795540566::0::1::::<>Node<><>0<>0<><>::
+::res://scripts/main/::1794887544
+TestRange.gd::GDScript::3710341923629443555::1795539343::0::1::::<>Node3D<><>0<>0<><>::
+::res://scripts/managers/::1794887358
+::res://scripts/multiplayer/::1795414616
+OnlineLobby.gd::GDScript::7090265875931963241::1795566771::0::1::::<>Control<><>0<>0<><>::
+::res://scripts/player/::1794887544
+PlayerController.gd::GDScript::3188371041267568638::1795568816::0::1::::<>CharacterBody3D<><>0<>0<><>::
+VirtualJoystick.gd::GDScript::8805460562039762629::1795540324::0::1::::<>Control<><>0<>0<><>::
+::res://scripts/progression/::1794887358
+::res://scripts/targets/::1794887544
+TrainingTarget.gd::GDScript::901391185926614553::1795419413::0::1::::<>StaticBody3D<><>0<>0<><>::
+::res://scripts/training/::1795430088
+TargetEntity.gd::GDScript::1373604584110377884::1795419413::0::1::::<>AnimatableBody3D<><>0<>0<><>::
+TrainingManager.gd::GDScript::27176639028965734::1795539343::0::1::::<>Node3D<><>0<>0<><>::
+::res://scripts/ui/::1795540347
+CampaignMenu.gd::GDScript::7769488838476020528::1795429475::0::1::::<>Control<><>0<>0<><>::
+MainMenu.gd::GDScript::1266981563612132030::1795541798::0::1::::<>Control<><>0<>0<><>::
+Phase1HUD.gd::GDScript::3945022356250640493::1795540788::0::1::::<>CanvasLayer<><>0<>0<><>::
+TouchControlEditor.gd::GDScript::5910944767937335539::1795540576::0::1::::<>Control<><>0<>0<><>::
+::res://scripts/weapons/::1794888533
+WeaponBase.gd::GDScript::108054750467318161::1795568683::0::1::::<>Node3D<><>0<>0<><>::
+WeaponData.gd::GDScript::9051272657911691236::1794888631::0::1::::<>Resource<><>0<>0<><>::
+WeaponManager.gd::GDScript::7377283653936706983::1795568691::0::1::::<>Node3D<><>0<>0<><>::
+::res://tests/::1795542017
+multiplayer_peer_smoke.gd::GDScript::8221075988888530572::1795568811::0::1::::<>Node<><>0<>0<><>::
+multiplayer_peer_smoke.tscn::PackedScene::-1::1795541067::0::1::::<><><>0<>0<><>::res://tests/multiplayer_peer_smoke.gd
+online_button_touch_smoke.gd::GDScript::3198624351133957156::1795566704::0::1::::<>Node<><>0<>0<><>::
+online_button_touch_smoke.tscn::PackedScene::-1::1795541807::0::1::::<><><>0<>0<><>::res://tests/online_button_touch_smoke.gd
+phase1_smoke.gd::GDScript::1631952237482060926::1794891055::0::1::::<>Node<><>0<>0<><>::
+phase1_smoke.tscn::PackedScene::-1::1794888813::0::1::::<><><>0<>0<><>::res://tests/phase1_smoke.gd
+phase2_weapon_smoke.gd::GDScript::7884296188443066497::1795540797::0::1::::<>Node<><>0<>0<><>::
+phase2_weapon_smoke.tscn::PackedScene::-1::1794888813::0::1::::<><><>0<>0<><>::res://tests/phase2_weapon_smoke.gd
+phase3_campaign_smoke.gd::GDScript::1167432552262136015::1794891844::0::1::::<>Node<><>0<>0<><>::
+phase3_campaign_smoke.tscn::PackedScene::-1::1794890236::0::1::::<><><>0<>0<><>::res://tests/phase3_campaign_smoke.gd
+touch_controls_smoke.gd::GDScript::3857514604553122296::1795540586::0::1::::<>Node<><>0<>0<><>::
+touch_controls_smoke.tscn::PackedScene::-1::1795539874::0::1::::<><><>0<>0<><>::res://tests/touch_controls_smoke.gd
+::res://tools/::1795538478
+capture_first_person_views.gd::GDScript::2838360285525246066::1795431755::0::1::::<>SceneTree<><>0<>0<><>::

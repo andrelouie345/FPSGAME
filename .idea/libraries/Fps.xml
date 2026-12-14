@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Fps">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Fps.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

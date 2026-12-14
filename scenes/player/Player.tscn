@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/PlayerController.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/weapons/WeaponManager.gd" id="2"]
+[ext_resource type="Resource" path="res://data/weapons/AK47.tres" id="3"]
+[ext_resource type="Resource" path="res://data/weapons/M4A1.tres" id="4"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_Player"]
+radius = 0.35
+height = 1.8
+
+[node name="Player" type="CharacterBody3D"]
+floor_snap_length = 0.1
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.9, 0)
+shape = SubResource("Capsule_Player")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 1.62, 0)
+current = true
+near = 0.05
+far = 120.0
+
+[node name="WeaponManager" type="Node3D" parent="Camera3D"]
+script = ExtResource("2")
+weapon_data = Array[Resource]([ExtResource("3"), ExtResource("4")])
